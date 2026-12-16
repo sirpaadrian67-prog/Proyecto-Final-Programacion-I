@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="src\Pieza.cpp">
+      <Filter>01-Pieza</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Tablero.cpp">
+      <Filter>02-Tablero</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Juego.cpp">
+      <Filter>03-Juego</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Interfaz.cpp">
+      <Filter>04-Interfaz</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>04-Interfaz</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Pieza.h">
+      <Filter>01-Pieza</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Tablero.h">
+      <Filter>02-Tablero</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Juego.h">
+      <Filter>03-Juego</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Interfaz.h">
+      <Filter>04-Interfaz</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="01-Pieza">
+      <UniqueIdentifier>{d4afc33c-0038-4c5f-861f-4a91064ffeff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02-Tablero">
+      <UniqueIdentifier>{ddb6fdcd-dad7-4e32-8a4e-aa90cea097f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03-Juego">
+      <UniqueIdentifier>{7c5f5386-fa39-4766-bf24-cc7905529cea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="04-Interfaz">
+      <UniqueIdentifier>{a57728e6-c6ab-4c3a-99cb-8ab9d4e3c31e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

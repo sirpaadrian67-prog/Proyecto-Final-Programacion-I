@@ -1,0 +1,9 @@
+# Compilación de Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
